@@ -50,12 +50,11 @@
         "text_pANKDp",
         "button_PLkbCR"
       ],
-      "disabled": true,
       "name": "Homepage Hero – Current",
       "settings": {
-        "image": "shopify://shop_images/glow-up-150-rh.webp",
-        "height": "adapt",
-        "desktop_image_width": "small",
+        "image": "shopify://shop_images/20230307_buddha_meets_asha.jpg",
+        "height": "medium",
+        "desktop_image_width": "large",
         "layout": "text_first",
         "desktop_content_position": "top",
         "desktop_content_alignment": "left",
@@ -173,6 +172,7 @@
         "slide_VwUpyP",
         "slide_nbH7HH"
       ],
+      "disabled": true,
       "name": "Black Friday Slideshow",
       "settings": {
         "layout": "full_bleed",

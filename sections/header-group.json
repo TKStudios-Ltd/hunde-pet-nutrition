@@ -125,7 +125,6 @@
         "announcement_dGfz9T",
         "announcement_rpEtnm"
       ],
-      "disabled": true,
       "name": "Social proof",
       "settings": {
         "color_scheme": "scheme-4128db30-0cc1-4950-b74a-bfa9c35e0bf9"
@@ -245,6 +244,7 @@
         "announcement_xwWian",
         "announcement_6HNTWy"
       ],
+      "disabled": true,
       "name": "Black Friday",
       "settings": {
         "color_scheme": "scheme-3"
@@ -358,14 +358,14 @@
       ],
       "name": "Free Shipping $150",
       "settings": {
-        "color_scheme": "scheme-4"
+        "color_scheme": "scheme-3"
       }
     }
   },
   "order": [
-    "announcement_bar_zxjR46",
+    "announcement-bar",
     "announcement_bar_kiiWff",
     "header",
-    "announcement-bar"
+    "announcement_bar_zxjR46"
   ]
 }
