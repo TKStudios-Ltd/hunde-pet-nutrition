@@ -11,123 +11,96 @@
   "name": "t:sections.header.name",
   "type": "header",
   "sections": {
-    "announcement_bar_zxjR46": {
+    "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_UFtLnF": {
+        "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "100+ 5-star reviews",
+            "text": "Free domestic shipping on orders over $150",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_t4yXh9": {
+        "announcement_jhnJ3p": {
           "type": "announcement",
           "settings": {
-            "text": "Pet nutritionist-founded and formulated",
-            "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "text": "Afterpay available",
+            "link": "",
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_f4Gjmf": {
+        "announcement_rxbgzA": {
           "type": "announcement",
           "settings": {
-            "text": "100+ 5-star reviews",
+            "text": "Free domestic shipping on orders over $150",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_jzfDxM": {
+        "announcement_fnjnxM": {
           "type": "announcement",
           "settings": {
-            "text": "Pet nutritionist-founded and formulated",
+            "text": "Afterpay available",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_39mMg7": {
+        "announcement_zrmNbj": {
           "type": "announcement",
           "settings": {
-            "text": "100+ 5-star reviews",
+            "text": "Free domestic shipping on orders over $150",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_P7HmWG": {
+        "announcement_4W6TdR": {
           "type": "announcement",
           "settings": {
-            "text": "Pet nutritionist-founded and formulated",
+            "text": "Afterpay available",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_G88KH3": {
+        "announcement_npzJd8": {
           "type": "announcement",
           "settings": {
-            "text": "100+ 5-star reviews",
+            "text": "Free domestic shipping on orders over $150",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_iWx4hC": {
+        "announcement_9VLcYL": {
           "type": "announcement",
           "settings": {
-            "text": "Pet nutritionist-founded and formulated",
+            "text": "Afterpay available",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         },
-        "announcement_6peBxP": {
+        "announcement_d9pVRc": {
           "type": "announcement",
           "settings": {
-            "text": "100+ 5-star reviews",
+            "text": "Free domestic shipping on orders over $150",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
-          }
-        },
-        "announcement_RDQX6e": {
-          "type": "announcement",
-          "settings": {
-            "text": "Pet nutritionist-founded and formulated",
-            "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
-          }
-        },
-        "announcement_dGfz9T": {
-          "type": "announcement",
-          "settings": {
-            "text": "100+ 5-star reviews",
-            "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
-          }
-        },
-        "announcement_rpEtnm": {
-          "type": "announcement",
-          "settings": {
-            "text": "Pet nutritionist-founded and formulated",
-            "link": "shopify://collections",
-            "image": "shopify://shop_images/Launch_assets.svg"
+            "image": "shopify://shop_images/Devils_HornsWeb.svg"
           }
         }
       },
       "block_order": [
-        "announcement_UFtLnF",
-        "announcement_t4yXh9",
-        "announcement_f4Gjmf",
-        "announcement_jzfDxM",
-        "announcement_39mMg7",
-        "announcement_P7HmWG",
-        "announcement_G88KH3",
-        "announcement_iWx4hC",
-        "announcement_6peBxP",
-        "announcement_RDQX6e",
-        "announcement_dGfz9T",
-        "announcement_rpEtnm"
+        "announcement-bar-0",
+        "announcement_jhnJ3p",
+        "announcement_rxbgzA",
+        "announcement_fnjnxM",
+        "announcement_zrmNbj",
+        "announcement_4W6TdR",
+        "announcement_npzJd8",
+        "announcement_9VLcYL",
+        "announcement_d9pVRc"
       ],
-      "name": "Social proof",
+      "name": "Free Shipping $150",
       "settings": {
-        "color_scheme": "scheme-4128db30-0cc1-4950-b74a-bfa9c35e0bf9"
+        "color_scheme": "scheme-3"
       }
     },
     "announcement_bar_kiiWff": {
@@ -269,96 +242,123 @@
         "padding_bottom": 20
       }
     },
-    "announcement-bar": {
+    "announcement_bar_zxjR46": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement-bar-0": {
+        "announcement_UFtLnF": {
           "type": "announcement",
           "settings": {
-            "text": "Free domestic shipping on orders over $150",
+            "text": "100+ 5-star reviews",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_jhnJ3p": {
+        "announcement_t4yXh9": {
           "type": "announcement",
           "settings": {
-            "text": "Afterpay available",
-            "link": "",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "text": "Pet nutritionist-founded and formulated",
+            "link": "shopify://collections",
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_rxbgzA": {
+        "announcement_f4Gjmf": {
           "type": "announcement",
           "settings": {
-            "text": "Free domestic shipping on orders over $150",
+            "text": "100+ 5-star reviews",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_fnjnxM": {
+        "announcement_jzfDxM": {
           "type": "announcement",
           "settings": {
-            "text": "Afterpay available",
+            "text": "Pet nutritionist-founded and formulated",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_zrmNbj": {
+        "announcement_39mMg7": {
           "type": "announcement",
           "settings": {
-            "text": "Free domestic shipping on orders over $150",
+            "text": "100+ 5-star reviews",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_4W6TdR": {
+        "announcement_P7HmWG": {
           "type": "announcement",
           "settings": {
-            "text": "Afterpay available",
+            "text": "Pet nutritionist-founded and formulated",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_npzJd8": {
+        "announcement_G88KH3": {
           "type": "announcement",
           "settings": {
-            "text": "Free domestic shipping on orders over $150",
+            "text": "100+ 5-star reviews",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_9VLcYL": {
+        "announcement_iWx4hC": {
           "type": "announcement",
           "settings": {
-            "text": "Afterpay available",
+            "text": "Pet nutritionist-founded and formulated",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         },
-        "announcement_d9pVRc": {
+        "announcement_6peBxP": {
           "type": "announcement",
           "settings": {
-            "text": "Free domestic shipping on orders over $150",
+            "text": "100+ 5-star reviews",
             "link": "shopify://collections",
-            "image": "shopify://shop_images/Devils_HornsWeb.svg"
+            "image": "shopify://shop_images/Launch_assets.svg"
+          }
+        },
+        "announcement_RDQX6e": {
+          "type": "announcement",
+          "settings": {
+            "text": "Pet nutritionist-founded and formulated",
+            "link": "shopify://collections",
+            "image": "shopify://shop_images/Launch_assets.svg"
+          }
+        },
+        "announcement_dGfz9T": {
+          "type": "announcement",
+          "settings": {
+            "text": "100+ 5-star reviews",
+            "link": "shopify://collections",
+            "image": "shopify://shop_images/Launch_assets.svg"
+          }
+        },
+        "announcement_rpEtnm": {
+          "type": "announcement",
+          "settings": {
+            "text": "Pet nutritionist-founded and formulated",
+            "link": "shopify://collections",
+            "image": "shopify://shop_images/Launch_assets.svg"
           }
         }
       },
       "block_order": [
-        "announcement-bar-0",
-        "announcement_jhnJ3p",
-        "announcement_rxbgzA",
-        "announcement_fnjnxM",
-        "announcement_zrmNbj",
-        "announcement_4W6TdR",
-        "announcement_npzJd8",
-        "announcement_9VLcYL",
-        "announcement_d9pVRc"
+        "announcement_UFtLnF",
+        "announcement_t4yXh9",
+        "announcement_f4Gjmf",
+        "announcement_jzfDxM",
+        "announcement_39mMg7",
+        "announcement_P7HmWG",
+        "announcement_G88KH3",
+        "announcement_iWx4hC",
+        "announcement_6peBxP",
+        "announcement_RDQX6e",
+        "announcement_dGfz9T",
+        "announcement_rpEtnm"
       ],
-      "name": "Free Shipping $150",
+      "name": "Social proof",
       "settings": {
-        "color_scheme": "scheme-3"
+        "color_scheme": "scheme-4128db30-0cc1-4950-b74a-bfa9c35e0bf9"
       }
     }
   },

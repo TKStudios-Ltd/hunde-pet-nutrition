@@ -12,12 +12,70 @@
     "main": {
       "type": "main-page",
       "settings": {
-        "padding_top": 80,
-        "padding_bottom": 80
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_bXWhYQ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_TgGTJp": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "block_heading_size": "h2",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_zBt8KW": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "block_heading_size": "h2",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_7HC9tA": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "block_heading_size": "h2",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_TgGTJp",
+        "column_zBt8KW",
+        "column_7HC9tA"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "Button label",
+        "button_link": "",
+        "color_scheme": "scheme-4128db30-0cc1-4950-b74a-bfa9c35e0bf9",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "multicolumn_bXWhYQ"
   ]
 }
